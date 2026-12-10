@@ -3,7 +3,7 @@
  "package": "pshield",
  "version": "1.0.0",
  "title": "مكتبة pshield للغة APL",
- "description": "مكتبة pshield للغة APL. كلمات عربية للغة APL تلف حزمة pshield.",
+ "description": "حماية المطالبات من التسريب بأسماء عربية: التمويه والخرائط.",
  "entry": "pshield_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
